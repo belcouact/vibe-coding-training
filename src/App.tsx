@@ -302,8 +302,8 @@ export default function App() {
               key={chapter.id}
               onClick={() => goToChapter(index)}
               className={`relative p-3 rounded-xl transition-all duration-300 group ${
-                currentChapterIdx === index 
-                    ? 'bg-slate-800 shadow-lg border border-slate-700' 
+                currentChapterIdx === index
+                    ? 'bg-slate-800 shadow-lg border border-slate-700'
                     : 'hover:bg-slate-900 border border-transparent'
               }`}
             >
